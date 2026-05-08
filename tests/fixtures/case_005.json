@@ -1,0 +1,27 @@
+{
+  "case_id": "C-005",
+  "case_type": "transaction_alert",
+  "raw_input": {
+    "case_id": "C-005",
+    "case_type": "transaction_alert",
+    "alert_reason": "velocity_attack",
+    "user": {
+      "user_id": "U-551220",
+      "email_hash": "83ae0a4d19c0",
+      "registered_country": "Philippines",
+      "account_age_days": 45
+    },
+    "transaction": {
+      "txn_id": "T-51220",
+      "amount_usd": 280.0,
+      "merchant": "Recharge Express",
+      "merchant_category": "gift_cards",
+      "timestamp": "2026-04-30T02:15:22+00:00"
+    },
+    "device": {
+      "device_id": "D-VEL-002",
+      "ip": "45.95.234.11",
+      "ip_country": "Russia"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "C-001",
+  "case_type": "transaction_alert",
+  "raw_input": {
+    "case_id": "C-001",
+    "case_type": "transaction_alert",
+    "alert_reason": "high_value_new_account",
+    "user": {
+      "user_id": "U-883421",
+      "email_hash": "a3f8b2c1e4f6",
+      "registered_country": "Singapore",
+      "account_age_days": 3
+    },
+    "transaction": {
+      "txn_id": "T-99281",
+      "amount_usd": 4850.0,
+      "merchant": "Crypto Exchange XYZ",
+      "merchant_category": "crypto_high_risk",
+      "timestamp": "2026-04-30T03:15:22+00:00"
+    },
+    "device": {
+      "device_id": "D-7782A",
+      "ip": "103.27.108.45",
+      "ip_country": "Indonesia"
+    }
+  }
+}

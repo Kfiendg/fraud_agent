@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fraud-agent"
+version = "0.1.0"
+description = "Day 1 scaffold for a fraud investigation copilot MVP."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "langgraph",
+    "langchain-anthropic",
+    "langchain-core",
+    "chromadb",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "python-dotenv",
+    "openai",
+    "sqlite-utils",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

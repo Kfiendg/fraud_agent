@@ -1,0 +1,390 @@
+[
+  {
+    "case_id": "HIST-2025-1102",
+    "fraud_type": "synthetic_identity",
+    "country": "Singapore",
+    "summary": "3-day-old account attempted a $5K crypto purchase from an Indonesian IP. Device was shared with 8 other accounts created the same week.",
+    "evidence": [
+      "new_account",
+      "geo_mismatch",
+      "device_farm"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Pattern aligned with mule onboarding. Shared emulator-backed device and cross-border crypto cash-out."
+  },
+  {
+    "case_id": "HIST-2025-1133",
+    "fraud_type": "synthetic_identity",
+    "country": "Singapore",
+    "summary": "Fresh Singapore account made an oversized crypto payment within 48 hours of signup using a device already linked to 6 users.",
+    "evidence": [
+      "new_account",
+      "crypto_high_risk",
+      "shared_device"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "High-value first-week payment with no normal baseline. Escalated after policy R-007 and similar-case retrieval."
+  },
+  {
+    "case_id": "HIST-2025-1188",
+    "fraud_type": "device_farm",
+    "country": "Indonesia",
+    "summary": "Gift-card spend from a device tied to 9 accounts over 10 days. Several accounts were only 1 to 2 weeks old.",
+    "evidence": [
+      "device_farm",
+      "gift_cards",
+      "cross_border_usage"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Entity-linkage signal was the decisive indicator. Similar merchant concentration across accounts."
+  },
+  {
+    "case_id": "HIST-2025-1211",
+    "fraud_type": "device_farm",
+    "country": "Singapore",
+    "summary": "Shared Android emulator used by 7 users to buy gift cards and wallet top-ups with moderate amounts intended to avoid single-limit triggers.",
+    "evidence": [
+      "shared_device",
+      "emulator",
+      "merchant_concentration"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Manual review found the ring rotated through the same IP pool. Device-sharing rule carried high weight."
+  },
+  {
+    "case_id": "HIST-2025-1275",
+    "fraud_type": "false_positive",
+    "country": "Singapore",
+    "summary": "Long-tenured user booked an expensive family trip from the home country using a stable device and ordinary travel merchant.",
+    "evidence": [
+      "large_amount",
+      "stable_device",
+      "domestic_ip"
+    ],
+    "verdict": "cleared",
+    "analyst_notes": "Amount was high but consistent with prior travel behavior. No device or geo anomalies."
+  },
+  {
+    "case_id": "HIST-2025-1299",
+    "fraud_type": "insufficient_evidence",
+    "country": "Singapore",
+    "summary": "Mid-aged account showed one moderate e-commerce payment from an unexpected country but lacked supporting device or velocity signals.",
+    "evidence": [
+      "geo_mismatch"
+    ],
+    "verdict": "needs_review",
+    "analyst_notes": "Analyst requested additional transaction-history and device checks before concluding."
+  },
+  {
+    "case_id": "HIST-2025-1310",
+    "fraud_type": "velocity_attack",
+    "country": "Philippines",
+    "summary": "Customer account generated 18 gift-card purchases in 20 hours from a blacklisted VPN endpoint.",
+    "evidence": [
+      "velocity_24h",
+      "blacklisted_ip",
+      "gift_cards"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Burst pattern and repeated merchant category made the case straightforward despite mid-life account age."
+  },
+  {
+    "case_id": "HIST-2025-1318",
+    "fraud_type": "velocity_attack",
+    "country": "Philippines",
+    "summary": "Twenty-two wallet top-ups were attempted overnight after weeks of otherwise normal low-frequency activity.",
+    "evidence": [
+      "velocity_attack",
+      "behavior_shift",
+      "high_risk_ip"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "The contrast with historical baseline was the strongest signal. Device remained stable but the IP was hostile."
+  },
+  {
+    "case_id": "HIST-2025-1344",
+    "fraud_type": "synthetic_identity",
+    "country": "Malaysia",
+    "summary": "New wallet account attempted a crypto purchase from an Indonesian IP and was linked to a shared emulator fingerprint.",
+    "evidence": [
+      "new_account",
+      "shared_device",
+      "geo_mismatch"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Cross-border first-payment risk matched prior synthetic-identity investigations."
+  },
+  {
+    "case_id": "HIST-2025-1391",
+    "fraud_type": "device_farm",
+    "country": "Indonesia",
+    "summary": "Seven related accounts used one device to purchase digital goods with slightly varied amounts intended to look organic.",
+    "evidence": [
+      "shared_device",
+      "digital_goods",
+      "pattern_repeat"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Shared-device signal plus repeated merchant profile justified escalation."
+  },
+  {
+    "case_id": "HIST-2025-1411",
+    "fraud_type": "account_takeover",
+    "country": "Philippines",
+    "summary": "Synthetic case 11 captured a mix of new_account, geo_mismatch, crypto_high_risk signals during review.",
+    "evidence": [
+      "new_account",
+      "geo_mismatch",
+      "crypto_high_risk"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1412",
+    "fraud_type": "synthetic_identity",
+    "country": "Malaysia",
+    "summary": "Synthetic case 12 captured a mix of shared_device, crypto_high_risk, velocity_24h signals during review.",
+    "evidence": [
+      "shared_device",
+      "crypto_high_risk",
+      "velocity_24h"
+    ],
+    "verdict": "needs_review",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1413",
+    "fraud_type": "device_farm",
+    "country": "Indonesia",
+    "summary": "Synthetic case 13 captured a mix of geo_mismatch, crypto_high_risk, velocity_24h signals during review.",
+    "evidence": [
+      "geo_mismatch",
+      "crypto_high_risk",
+      "velocity_24h"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1414",
+    "fraud_type": "velocity_attack",
+    "country": "Thailand",
+    "summary": "Synthetic case 14 captured a mix of crypto_high_risk, velocity_24h, emulator signals during review.",
+    "evidence": [
+      "crypto_high_risk",
+      "velocity_24h",
+      "emulator"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1415",
+    "fraud_type": "account_takeover",
+    "country": "Singapore",
+    "summary": "Synthetic case 15 captured a mix of shared_device, velocity_24h, blacklisted_ip signals during review.",
+    "evidence": [
+      "shared_device",
+      "velocity_24h",
+      "blacklisted_ip"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1416",
+    "fraud_type": "synthetic_identity",
+    "country": "Philippines",
+    "summary": "Synthetic case 16 captured a mix of emulator, new_account, blacklisted_ip signals during review.",
+    "evidence": [
+      "emulator",
+      "new_account",
+      "blacklisted_ip"
+    ],
+    "verdict": "needs_review",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1417",
+    "fraud_type": "device_farm",
+    "country": "Malaysia",
+    "summary": "Synthetic case 17 captured a mix of blacklisted_ip, shared_device, geo_mismatch signals during review.",
+    "evidence": [
+      "blacklisted_ip",
+      "shared_device",
+      "geo_mismatch"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1418",
+    "fraud_type": "velocity_attack",
+    "country": "Indonesia",
+    "summary": "Synthetic case 18 captured a mix of blacklisted_ip, merchant_concentration, crypto_high_risk signals during review.",
+    "evidence": [
+      "blacklisted_ip",
+      "merchant_concentration",
+      "crypto_high_risk"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1419",
+    "fraud_type": "account_takeover",
+    "country": "Thailand",
+    "summary": "Synthetic case 19 captured a mix of new_account, geo_mismatch, emulator signals during review.",
+    "evidence": [
+      "new_account",
+      "geo_mismatch",
+      "emulator"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1420",
+    "fraud_type": "synthetic_identity",
+    "country": "Singapore",
+    "summary": "Synthetic case 20 captured a mix of emulator, new_account, crypto_high_risk signals during review.",
+    "evidence": [
+      "emulator",
+      "new_account",
+      "crypto_high_risk"
+    ],
+    "verdict": "needs_review",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1421",
+    "fraud_type": "device_farm",
+    "country": "Philippines",
+    "summary": "Synthetic case 21 captured a mix of blacklisted_ip, velocity_24h, crypto_high_risk signals during review.",
+    "evidence": [
+      "blacklisted_ip",
+      "velocity_24h",
+      "crypto_high_risk"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1422",
+    "fraud_type": "velocity_attack",
+    "country": "Malaysia",
+    "summary": "Synthetic case 22 captured a mix of crypto_high_risk, new_account, geo_mismatch signals during review.",
+    "evidence": [
+      "crypto_high_risk",
+      "new_account",
+      "geo_mismatch"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1423",
+    "fraud_type": "account_takeover",
+    "country": "Indonesia",
+    "summary": "Synthetic case 23 captured a mix of emulator, shared_device, new_account signals during review.",
+    "evidence": [
+      "emulator",
+      "shared_device",
+      "new_account"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1424",
+    "fraud_type": "synthetic_identity",
+    "country": "Thailand",
+    "summary": "Synthetic case 24 captured a mix of merchant_concentration, blacklisted_ip, velocity_24h signals during review.",
+    "evidence": [
+      "merchant_concentration",
+      "blacklisted_ip",
+      "velocity_24h"
+    ],
+    "verdict": "needs_review",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1425",
+    "fraud_type": "device_farm",
+    "country": "Singapore",
+    "summary": "Synthetic case 25 captured a mix of geo_mismatch, velocity_24h, crypto_high_risk signals during review.",
+    "evidence": [
+      "geo_mismatch",
+      "velocity_24h",
+      "crypto_high_risk"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1426",
+    "fraud_type": "velocity_attack",
+    "country": "Philippines",
+    "summary": "Synthetic case 26 captured a mix of emulator, merchant_concentration, geo_mismatch signals during review.",
+    "evidence": [
+      "emulator",
+      "merchant_concentration",
+      "geo_mismatch"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1427",
+    "fraud_type": "account_takeover",
+    "country": "Malaysia",
+    "summary": "Synthetic case 27 captured a mix of velocity_24h, merchant_concentration, geo_mismatch signals during review.",
+    "evidence": [
+      "velocity_24h",
+      "merchant_concentration",
+      "geo_mismatch"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1428",
+    "fraud_type": "synthetic_identity",
+    "country": "Indonesia",
+    "summary": "Synthetic case 28 captured a mix of blacklisted_ip, new_account, merchant_concentration signals during review.",
+    "evidence": [
+      "blacklisted_ip",
+      "new_account",
+      "merchant_concentration"
+    ],
+    "verdict": "needs_review",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1429",
+    "fraud_type": "device_farm",
+    "country": "Thailand",
+    "summary": "Synthetic case 29 captured a mix of new_account, shared_device, emulator signals during review.",
+    "evidence": [
+      "new_account",
+      "shared_device",
+      "emulator"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  },
+  {
+    "case_id": "HIST-2025-1430",
+    "fraud_type": "velocity_attack",
+    "country": "Singapore",
+    "summary": "Synthetic case 30 captured a mix of blacklisted_ip, velocity_24h, merchant_concentration signals during review.",
+    "evidence": [
+      "blacklisted_ip",
+      "velocity_24h",
+      "merchant_concentration"
+    ],
+    "verdict": "confirmed_fraud",
+    "analyst_notes": "Generated historical case used to support Day 1 retrieval demos and metadata filtering."
+  }
+]

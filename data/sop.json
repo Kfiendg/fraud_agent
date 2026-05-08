@@ -1,0 +1,14 @@
+{
+  "transaction_alert": {
+    "investigation_steps": [
+      "Check transaction history for velocity patterns",
+      "Check device intelligence for sharing or emulator signals",
+      "Check IP and geo consistency for VPN, proxy, or blacklist hits",
+      "Retrieve similar past cases by signal pattern",
+      "Retrieve relevant policy rules"
+    ],
+    "minimum_evidence_for_high_risk": 3,
+    "auto_action_allowed": false,
+    "human_review_threshold": 0.6
+  }
+}

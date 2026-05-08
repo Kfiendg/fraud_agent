@@ -1,0 +1,27 @@
+{
+  "case_id": "C-003",
+  "case_type": "transaction_alert",
+  "raw_input": {
+    "case_id": "C-003",
+    "case_type": "transaction_alert",
+    "alert_reason": "large_transaction_existing_user",
+    "user": {
+      "user_id": "U-120045",
+      "email_hash": "9ab4f61355ce",
+      "registered_country": "Singapore",
+      "account_age_days": 540
+    },
+    "transaction": {
+      "txn_id": "T-30045",
+      "amount_usd": 2200.0,
+      "merchant": "Pacific Air",
+      "merchant_category": "travel",
+      "timestamp": "2026-04-29T01:15:22+00:00"
+    },
+    "device": {
+      "device_id": "D-LEGIT-009",
+      "ip": "203.116.45.12",
+      "ip_country": "Singapore"
+    }
+  }
+}

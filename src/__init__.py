@@ -1,0 +1,1 @@
+"""Fraud agent package scaffold."""

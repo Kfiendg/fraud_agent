@@ -1,0 +1,27 @@
+{
+  "case_id": "C-002",
+  "case_type": "transaction_alert",
+  "raw_input": {
+    "case_id": "C-002",
+    "case_type": "transaction_alert",
+    "alert_reason": "shared_device_farm",
+    "user": {
+      "user_id": "U-440018",
+      "email_hash": "dc92107fa431",
+      "registered_country": "Singapore",
+      "account_age_days": 12
+    },
+    "transaction": {
+      "txn_id": "T-44018",
+      "amount_usd": 920.0,
+      "merchant": "Gift Card World",
+      "merchant_category": "gift_cards",
+      "timestamp": "2026-04-29T21:15:22+00:00"
+    },
+    "device": {
+      "device_id": "D-FARM-001",
+      "ip": "118.137.22.8",
+      "ip_country": "Indonesia"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "C-004",
+  "case_type": "transaction_alert",
+  "raw_input": {
+    "case_id": "C-004",
+    "case_type": "transaction_alert",
+    "alert_reason": "needs_additional_evidence",
+    "user": {
+      "user_id": "U-771099",
+      "email_hash": "0db42f8a3d21",
+      "registered_country": "Singapore",
+      "account_age_days": 14
+    },
+    "transaction": {
+      "txn_id": "T-71099",
+      "amount_usd": 1350.0,
+      "merchant": "Marketplace Hub",
+      "merchant_category": "ecommerce",
+      "timestamp": "2026-04-29T09:15:22+00:00"
+    },
+    "device": {
+      "device_id": "D-AMB-004",
+      "ip": "8.8.8.8",
+      "ip_country": "United States"
+    }
+  }
+}
